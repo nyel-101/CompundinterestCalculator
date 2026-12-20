@@ -6,6 +6,7 @@ A project repository for CompundinterestCalculator.
 
 - `CompundinterestCalculator/`
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 
