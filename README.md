@@ -1,0 +1,14 @@
+# Compundinterestcalculator
+
+A project repository for CompundinterestCalculator.
+
+## Project Structure
+
+- `CompundinterestCalculator/`
+- `LICENSE`
+- `furry/`
+- `fury/`
+
+## Getting Started
+
+Clone this repository and open it in your preferred editor or runtime environment.
